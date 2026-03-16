@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media screen and (max-width: 600px) {
+            * {
+                margin: 0;
+                padding: 0;
+                font-family: sans-serif;
+            }
+
+            img {
+                width: 100%;
+            }
+
+            section {
+                display: flex;
+                justify-content: space-around;
+                flex-direction: column;
+                height: 100vh;
+                background: #A4D5F6;
+                align-items: center;
+            }
+
+            button {
+                padding: 10px 30px;
+                font-size: 1.3rem;
+            }
+
+            h1 {
+                text-align: center;
+                font-size: 1rem;
+                width: 50%;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section id="tutorial">
+        <h1>Você pode acompanhar sua evolução em ficar "De boas" com as nossas estatísticas inteligentes. </h1>
+
+        <img src="img/bob3.png" alt="img do bob">
+
+        <button type="submit" onclick="proxima()">PRÓXIMO</button>
+    </section>
+    <script>
+        function proxima(){
+            window.location.href="tela_inicial.html";
+        }
+    </script>
+</body>
+
+</html>
