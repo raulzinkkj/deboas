@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-around;
+            border-bottom: solid black 1px;
+            height: 50px;
+            align-items: center;
+        }
+
+        body {
+            background: #A4D5F6;
+        }
+
+        img {
+            width: 150px;
+        }
+
+        .ficar,
+        .olha,
+        .dormir {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr;
+            height: calc(100vh - 50px);
+        }
+
+        .ficar {
+            background: #8dbeda;
+        }
+
+        .ficar img {
+            transition: 1s;
+        }
+
+        .olha {
+            background: #4292bf;
+        }
+
+        .olha img {
+            transition: 0.5s;
+        }
+
+        .dormir {
+            background: #295872;
+        }
+
+        .dormir img {
+            transition: 0.5s;
+        }
+
+        h1 {
+            font-size: 1.2rem;
+        }
+
+        .avancar {
+            width: 80px;
+        }
+
+        /*
+        .texto {
+            width: 150px;
+            height: 150px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            font-weight: 300;
+        }
+*/
+        header img {
+            width: 40px;
+        }
+
+        .rotate:hover {
+            transform: rotate(360deg);
+
+        }
+
+        .aumenta:hover {
+            transform: scale(1.5);
+        }
+
+        .diminui:hover {
+            transform: translateY(-15px);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="img/left.svg" alt="" onclick="voltar()">
+
+        <h2>OBJETIVOS</h2>
+
+        <img src="img/chart.svg" alt="">
+    </header>
+
+    <div class="container">
+        <div class="ficar" onclick="sussa()">
+            <img src="img/bob6.png" alt="bob" class="rotate">
+            <div class="texto">
+                <h1>FICAR SUSSA</h1>
+                <span>Relaxar, reduzir a ansiedade e o stress</span>
+            </div>
+            <img src="img/right.svg" alt="" class="avancar">
+        </div>
+
+        <div class="olha" onclick="foca()">
+            <img src="img/bob5.png" alt="bob" class="aumenta">
+            <div class="texto">
+                <h1>OLHA A FOCA!</h1>
+                <span>Aumentar o foco</span>
+            </div>
+            <img src="img/right.svg" alt="" class="avancar">
+
+        </div>
+
+        <div class="dormir" onclick="deboas()">
+            <img src="img/bob4.png" alt="bob" class="diminui">
+            <div class="texto">
+                <h1>DORMIR DEBOAS</h1>
+                <span>Dormir melhor</span>
+            </div>
+            <img src="img/right.svg" alt="" class="avancar">
+        </div>
+    </div>
+    <script>
+        function voltar() {
+            window.location.href = "tutorial1.html";
+        }
+        function sussa() {
+            window.location.href = "ficarsussa.html";
+        }
+        function foca() {
+            window.location.href = "olhaafoca.html";
+        }
+        function deboas() {
+            window.location.href = "dormirdeboas.html";
+        }
+    </script>
+</body>
+
+</html>

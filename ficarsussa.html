@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+
+        header img {
+            width: 40px;
+        }
+
+        header {
+            height: 50px;
+            display: flex;
+            justify-content: right;
+        }
+
+        body {
+            background: #8dbeda;
+        }
+
+        img {
+            width: 250px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-direction: column;
+            height: calc(100vh - 50px);
+        }
+
+        h1 {
+            font-size: 1.4rem;
+            border: solid 1px black;
+            width: 100px;
+            text-align: center;
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+        .container img {
+            transition: 1s;
+        }
+
+        .rotate:hover {
+            transform: rotate(360deg);
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="img/x.svg" alt="" onclick="voltar()">
+    </header>
+    <div class="container">
+        <img src="img/bob6.png" alt="" class="rotate">
+
+        <audio src="meditacao.mp3" id="meuAudio" controls onclick="tocarumMinuto()"></audio>
+
+        <span>OBJETIVO</span>
+        <h1>FICAR SUSSA</h1>
+    </div>
+    <script>
+        function voltar() {
+            window.location.href = "tela_inicial.html";
+        }
+        function tocarumMinuto() {
+            const audio = document.getElementById("meuAudio");
+
+            audio.currentTime = 0;
+            audio.play();
+
+            const limite = 60;
+
+            const controle = () => {
+                if (audio.currentTime >= limite) {
+                    audio.pause();
+                    audio.removeEventListener("timeupdate", controls);
+                }
+            };
+            audio.addEventListener("timeupdate", controls);
+        }
+    </script>
+</body>
+
+</html>
